@@ -68,7 +68,8 @@ Then open the setup link it prints, create the admin with two-factor sign-in, co
 - 📈 **Live monitoring**: requests, p95 response times, uptime, grouped Laravel errors, server CPU and memory
 - 🐛 **Error tracking with GlitchTip** on your own server: issues, performance, and logs inside the panel, one click adds the Sentry SDK to the code, and the AI chat fixes a site's errors and deploys
 - 🛡️ **Attack detection** with one-click IP blocking, 💓 heartbeats for cron jobs
-- 💬 **Telegram alerts** for deploys, downtime, crashed workers, error spikes, slow responses, and a full disk, with your own bot or through Laravelify Cloud with no setup
+- 💬 **Telegram alerts** for deploys, downtime, crashed workers, error spikes, slow responses, and a full disk, with your own bot or through Laravelify Cloud with no setup; more chats can each get only chosen websites
+- 👥 **Give access**: invite a client or teammate with a one-time link to chosen groups, websites, and sections, read only or read and write
 - 🖥️ **Live terminal** for every site: answer the questions a command asks, Ctrl+C, Artisan and PM2 autocomplete
 - 🔐 **Separate users**: the panel runs as its own user, and each website runs as its own, so one site cannot read the panel or another site
 - 🔑 **Protect a website** with basic auth: a username and password, or your 6-digit **authenticator code** that lets your browser in for a day; hide it from search engines and refuse crawlers
